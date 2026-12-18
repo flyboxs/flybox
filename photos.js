@@ -17,12 +17,12 @@
    ─────────────────────────────────────────────────────────────── */
 
 window.PHOTOS = [
-  'photos/001.jpg',
-  'photos/002.jpg',
-  'photos/003.jpg',
-  'photos/004.jpg',
-  'photos/005.jpg',
-  'photos/006.jpg',
-  'photos/007.jpg',
-  'photos/008.jpg',
+  'https://wsrv.nl/?url=flyboxs.github.io/flybox/photos/001.jpg&w=1800&output=jpg&q=78',
+  'https://wsrv.nl/?url=flyboxs.github.io/flybox/photos/002.jpg&w=1800&output=jpg&q=78',
+  'https://wsrv.nl/?url=flyboxs.github.io/flybox/photos/003.jpg&w=1800&output=jpg&q=78',
+  'https://wsrv.nl/?url=flyboxs.github.io/flybox/photos/004.jpg&w=1800&output=jpg&q=78',
+  'https://wsrv.nl/?url=flyboxs.github.io/flybox/photos/005.jpg&w=1800&output=jpg&q=78',
+  'https://wsrv.nl/?url=flyboxs.github.io/flybox/photos/006.jpg&w=1800&output=jpg&q=78',
+  'https://wsrv.nl/?url=flyboxs.github.io/flybox/photos/007.jpg&w=1800&output=jpg&q=78',
+  'https://wsrv.nl/?url=flyboxs.github.io/flybox/photos/008.jpg&w=1800&output=jpg&q=78',
 ];
